@@ -34,7 +34,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "a.francis@uws.edu.au",
-    WWWHome       := "http://staff.scm.uws.edu.au/~andrew/",
+    WWWHome       := "https://www.unsw.edu.au/staff/andrew-francis",
     PostalAddress := Concatenation( [
                        "School of Computing, Engineering and Mathematics",
                        " Australia"] ),
@@ -58,7 +58,7 @@ AbstractHTML := Concatenation(
   "<span class=\"pkgname\">GAP</span>  package  for algebraic tools",
   "for bacterial genomics."),
 
-PackageWWWHome := "https://bitbucket.org/dersu/biogap",
+PackageWWWHome := "https://github.com/gap-packages/biogap",
 
 PackageDoc := rec(
   BookName  := "biogap",
