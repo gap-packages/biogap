@@ -63,7 +63,7 @@
       <Item> download and install the <Package>Orb</Package> package version 
       3.7 or higher. For more details go to:
       <Alt    Only="LaTeX">\vspace{\baselineskip}</Alt><P/>
-          <Alt Only="LaTeX">\noindent\vspace{\baselineskip}</Alt><URL>http://www-groups.mcs.st-and.ac.uk/~neunhoef/Computer/Software/Gap/orb.html
+          <Alt Only="LaTeX">\noindent\vspace{\baselineskip}</Alt><URL>https://gap-packages.github.io/orb/
       </URL><P/>
       <Alt Only="LaTeX">\noindent</Alt> Note that both <Package>Orb</Package>
       and <Package>Viz</Package> are faster if <Package>Orb</Package>
@@ -110,7 +110,7 @@ gap> LoadPackage("biogap");
 ───────────────────────────────────────────────────────────
 Loading  biogap 0.1.x (biogap - Bacterial Genomics in GAP)
 by Attila Egri-Nagy (http://www.egri-nagy.hu) and
-   Andrew Francis (http://staff.scm.uws.edu.au/~andrew/).
+   Andrew Francis (https://www.unsw.edu.au/staff/andrew-francis).
 Homepage: na
 ───────────────────────────────────────────────────────────
 true
