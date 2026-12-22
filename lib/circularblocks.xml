@@ -31,7 +31,7 @@
   <Func Arg="n" Name="CircularBlocks" />
   <Func Arg="n, size" Name="LimitedCircularBlocks" />
   <Description>
-    Creates all or all of some limiting size contiguous block of a circular genome of n regions.
+    Creates all or all of some limiting size contiguous blocks of a circular genome of n regions.
     <Example>
       gap> CircularBlocks(3);         
       [ [ 1 ], [ 2 ], [ 3 ], 
