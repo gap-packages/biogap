@@ -2,7 +2,7 @@
 <ManSection >
   <Func Arg="n" Name="HyperOctahedralAlgebraicGens" />
   <Description>
-    A minimal set of generator set containing a transposition, a full cycle and an elementary inversion.
+    A minimal set of generators containing a transposition, a full cycle and an elementary inversion.
     The number of points (regions) needs to be specified.
     <Example>
     gap> HyperOctahedralAlgebraicGens(5);               
